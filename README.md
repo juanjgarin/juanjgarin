@@ -2,11 +2,9 @@
 
 .NET developer focused on **backend & full stack**. 5+ years building enterprise software for the cruise industry, now co-founding [Synclear](https://synclear.com.ar), where we build custom systems and our own SaaS products.
 
-```
-now      →  building CVfy & Campify at Synclear
-learning →  .NET 10 · Clean Architecture · AI apps
-based    →  Entre Ríos, Argentina
-```
+**Now** &nbsp;Building CVfy and Campify at Synclear  
+**Learning** &nbsp;Modern .NET · AI integrations · Cloud  
+**Tools** &nbsp;Claude Code as my AI pair programmer
 
 <br>
 
